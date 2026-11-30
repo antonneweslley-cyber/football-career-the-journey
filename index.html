@@ -40,6 +40,22 @@ input,select{background:#0d141d;border:1px solid var(--line);border-radius:9px;c
 
 
 @media(max-width:760px){.wrap{padding:12px}.span8,.span6,.span4,.span3{grid-column:span 12}.hero{min-height:240px;padding:20px}.top{align-items:flex-start}.tabs{margin:0 -4px}.card{padding:13px}.big{font-size:27px}}
+
+html, body {
+  height: auto !important;
+  min-height: 100%;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+body {
+  position: relative;
+}
+.wrap {
+  min-height: 100vh;
+  height: auto !important;
+  overflow: visible !important;
+}
+
 </style></head>
 <body><div class="wrap">
 <header class="top"><div><div class="eyebrow">A FOOTBALL LIFE SIMULATOR</div><div class="brand">FOOTBALL CAREER <span>— THE JOURNEY</span></div></div><div class="small muted" id="topSave">OFFLINE CAREER ENGINE</div></header>
